@@ -22,18 +22,18 @@
   "leverage": 2.0,
   "backtest": "research/growth.py, 1996-10 to 2026-09 on index funds: 10.69% CAGR vs 10.20% for the S&P 500 TR, -27.2% vs -55.3% max drawdown"
  },
- "cash": 59714.737940295374,
+ "cash": 59727.51584678692,
  "positions": {
   "VTV": {
    "shares": 77.17317184381382,
    "avg_price": 220.4248639143209,
-   "last": 223.3000030517578,
+   "last": 225.5399932861328,
    "opened": "2026-09-24"
   },
   "VNQ": {
    "shares": 178.1444530258779,
    "avg_price": 95.66000366210938,
-   "last": 95.1500015258789,
+   "last": 95.4009017944336,
    "opened": "2026-11-25"
   }
  },
@@ -601,6 +601,30 @@
     "SPY": 95534.29,
     "QQQ": 88807.18
    }
+  },
+  {
+   "date": "2026-12-01",
+   "value": 93915.73,
+   "invested": 34194.6,
+   "cash": 59721.13,
+   "n": 2,
+   "gross": 0.364,
+   "bench": {
+    "SPY": 96333.32,
+    "QQQ": 90407.5
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "value": 94128.29,
+   "invested": 34400.78,
+   "cash": 59727.52,
+   "n": 2,
+   "gross": 0.365,
+   "bench": {
+    "SPY": 96320.29,
+    "QQQ": 89908.24
+   }
   }
  ],
  "trades": [
@@ -878,6 +902,10 @@
     "IEF": "below its 210-day average",
     "LQD": "below its 210-day average"
    }
+  },
+  {
+   "date": "2026-12-02",
+   "msg": "backfilled 2 missed sessions (2026-12-01 to 2026-12-02)"
   }
  ]
 }
