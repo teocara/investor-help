@@ -21,127 +21,127 @@
   "leverage": null,
   "house_rules": "position count, equal weighting, sector cap and costs are house convention, not the table's \u2014 it supplies entries and exits only"
  },
- "cash": 0.0,
+ "cash": 241.33053086811742,
  "positions": {
   "BRK-B": {
    "shares": 9.789422283974496,
    "avg_price": 504.260009765625,
-   "last": 577.3699951171875,
+   "last": 571.489990234375,
    "opened": "2026-10-05"
   },
   "HDB": {
    "shares": 226.44860822997157,
    "avg_price": 22.280000686645508,
-   "last": 28.600000381469727,
+   "last": 28.3700008392334,
    "opened": "2026-10-09"
   },
   "NOW": {
    "shares": 46.71619011438594,
    "avg_price": 102.76000213623047,
-   "last": 86.16999816894531,
+   "last": 83.9800033569336,
    "opened": "2026-11-09"
-  },
-  "UNH": {
-   "shares": 13.276797477141915,
-   "avg_price": 349.9100036621094,
-   "last": 361.5799865722656,
-   "opened": "2026-11-18"
-  },
-  "SAP": {
-   "shares": 22.72022762505126,
-   "avg_price": 203.39999389648438,
-   "last": 209.07000732421875,
-   "opened": "2026-11-23"
-  },
-  "TCEHY": {
-   "shares": 104.45962895411715,
-   "avg_price": 44.2400016784668,
-   "last": 44.439998626708984,
-   "opened": "2026-11-23"
   },
   "MSFT": {
    "shares": 9.25285051396635,
    "avg_price": 496.1300048828125,
-   "last": 476.8800048828125,
+   "last": 457.8900146484375,
    "opened": "2026-11-24"
   },
   "JPM": {
    "shares": 14.435879432619233,
    "avg_price": 322.30999755859375,
-   "last": 311.5299987792969,
+   "last": 312.69000244140625,
    "opened": "2026-11-30"
   },
   "GS": {
    "shares": 5.49000442921862,
    "avg_price": 849.52001953125,
-   "last": 806.22998046875,
+   "last": 816.2100219726562,
    "opened": "2026-12-02"
   },
   "COF": {
    "shares": 25.85244639763132,
    "avg_price": 179.4600067138672,
-   "last": 176.1699981689453,
+   "last": 173.66000366210938,
    "opened": "2026-12-03"
   },
   "IBIT": {
    "shares": 156.36940317353452,
    "avg_price": 29.670000076293945,
-   "last": 26.850000381469727,
+   "last": 28.3700008392334,
    "opened": "2026-12-03"
-  },
-  "CEG": {
-   "shares": 18.519979310470298,
-   "avg_price": 248.0500030517578,
-   "last": 240.1199951171875,
-   "opened": "2026-12-04"
   },
   "UBER": {
    "shares": 71.69374417493007,
    "avg_price": 63.86000061035156,
-   "last": 62.380001068115234,
-   "opened": "2026-12-07"
-  },
-  "NVDA": {
-   "shares": 34.98405071895762,
-   "avg_price": 130.8699951171875,
-   "last": 129.86000061035156,
+   "last": 61.56999969482422,
    "opened": "2026-12-07"
   },
   "AMD": {
    "shares": 10.991070922323077,
    "avg_price": 418.9599914550781,
-   "last": 418.9599914550781,
+   "last": 437.8500061035156,
    "opened": "2026-12-08"
   },
   "WSM": {
    "shares": 24.519802475346836,
    "avg_price": 187.8000030517578,
-   "last": 187.8000030517578,
-   "opened": "2026-12-08"
-  },
-  "CHRD": {
-   "shares": 36.34427064414007,
-   "avg_price": 126.69999694824219,
-   "last": 126.69999694824219,
+   "last": 189.39999389648438,
    "opened": "2026-12-08"
   },
   "KRE": {
    "shares": 70.16332732603944,
    "avg_price": 65.62999725341797,
-   "last": 65.62999725341797,
+   "last": 65.1500015258789,
    "opened": "2026-12-08"
   },
   "RH": {
    "shares": 51.59461041679142,
    "avg_price": 89.25,
-   "last": 89.25,
+   "last": 89.88999938964844,
    "opened": "2026-12-08"
   },
   "AI": {
    "shares": 553.8479808784621,
    "avg_price": 5.849999904632568,
-   "last": 5.849999904632568,
+   "last": 5.650000095367432,
    "opened": "2026-12-08"
+  },
+  "AVGO": {
+   "shares": 14.559192332115739,
+   "avg_price": 316.3699951171875,
+   "last": 316.3699951171875,
+   "opened": "2026-12-09"
+  },
+  "MC": {
+   "shares": 93.3351924911824,
+   "avg_price": 49.349998474121094,
+   "last": 49.349998474121094,
+   "opened": "2026-12-09"
+  },
+  "EBAY": {
+   "shares": 43.217222066884524,
+   "avg_price": 106.58000183105469,
+   "last": 106.58000183105469,
+   "opened": "2026-12-09"
+  },
+  "PLNT": {
+   "shares": 82.70949399543643,
+   "avg_price": 55.689998626708984,
+   "last": 55.689998626708984,
+   "opened": "2026-12-09"
+  },
+  "KBE": {
+   "shares": 76.55130043528781,
+   "avg_price": 60.16999816894531,
+   "last": 60.16999816894531,
+   "opened": "2026-12-09"
+  },
+  "SYF": {
+   "shares": 70.08660257861709,
+   "avg_price": 65.72000122070312,
+   "last": 65.72000122070312,
+   "opened": "2026-12-09"
   }
  },
  "equity": [
@@ -726,6 +726,17 @@
    "bench": {
     "SPY": 94418.52,
     "QQQ": 87671.03
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "value": 92186.38,
+   "invested": 91945.05,
+   "cash": 241.33,
+   "n": 20,
+   "bench": {
+    "SPY": 94469.36,
+    "QQQ": 88205.37
    }
   }
  ],
@@ -3369,6 +3380,126 @@
    "price": 5.85,
    "fee": 3.24,
    "reason": "Entry \u2014 RSI 25.0, score 5.0"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "SELL",
+   "ticker": "UNH",
+   "shares": 13.2768,
+   "price": 359.68,
+   "fee": 4.78,
+   "pnl": 124.94,
+   "held_days": 21,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "SELL",
+   "ticker": "SAP",
+   "shares": 22.7202,
+   "price": 207.5,
+   "fee": 4.71,
+   "pnl": 88.44,
+   "held_days": 16,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "SELL",
+   "ticker": "TCEHY",
+   "shares": 104.4596,
+   "price": 44.49,
+   "fee": 4.65,
+   "pnl": 21.47,
+   "held_days": 16,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "SELL",
+   "ticker": "CEG",
+   "shares": 18.52,
+   "price": 242.32,
+   "fee": 4.49,
+   "pnl": -110.61,
+   "held_days": 5,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "SELL",
+   "ticker": "NVDA",
+   "shares": 34.9841,
+   "price": 132.82,
+   "fee": 4.65,
+   "pnl": 63.57,
+   "held_days": 2,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "SELL",
+   "ticker": "CHRD",
+   "shares": 36.3443,
+   "price": 128.27,
+   "fee": 4.66,
+   "pnl": 52.4,
+   "held_days": 1,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "BUY",
+   "ticker": "AVGO",
+   "shares": 14.5592,
+   "price": 316.37,
+   "fee": 4.61,
+   "reason": "Entry \u2014 RSI 38.1, score 8.0"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "BUY",
+   "ticker": "MC",
+   "shares": 93.3352,
+   "price": 49.35,
+   "fee": 4.61,
+   "reason": "Entry \u2014 RSI 28.5, score 6.0"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "BUY",
+   "ticker": "EBAY",
+   "shares": 43.2172,
+   "price": 106.58,
+   "fee": 4.61,
+   "reason": "Entry \u2014 RSI 23.2, score 5.0"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "BUY",
+   "ticker": "PLNT",
+   "shares": 82.7095,
+   "price": 55.69,
+   "fee": 4.61,
+   "reason": "Entry \u2014 RSI 25.0, score 5.0"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "BUY",
+   "ticker": "KBE",
+   "shares": 76.5513,
+   "price": 60.17,
+   "fee": 4.61,
+   "reason": "Entry \u2014 RSI 25.7, score 5.0"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "BUY",
+   "ticker": "SYF",
+   "shares": 70.0866,
+   "price": 65.72,
+   "fee": 4.61,
+   "reason": "Entry \u2014 RSI 27.6, score 5.0"
   }
  ],
  "benchmarks": {
@@ -3672,6 +3803,11 @@
    "date": "2026-12-08",
    "msg": "28 long signals, 20 held",
    "snapshot": "2026-12-09T06:09:51Z"
+  },
+  {
+   "date": "2026-12-09",
+   "msg": "22 long signals, 20 held",
+   "snapshot": "2026-12-10T10:03:09Z"
   }
  ]
 }
