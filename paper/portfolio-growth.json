@@ -22,18 +22,12 @@
   "leverage": 2.0,
   "backtest": "research/growth.py, 1996-10 to 2026-09 on index funds: 10.69% CAGR vs 10.20% for the S&P 500 TR, -27.2% vs -55.3% max drawdown"
  },
- "cash": 59787.95812171071,
+ "cash": 76302.75293183509,
  "positions": {
-  "VTV": {
-   "shares": 77.17317184381382,
-   "avg_price": 220.4248639143209,
-   "last": 217.49000549316406,
-   "opened": "2026-09-24"
-  },
   "VNQ": {
    "shares": 178.1444530258779,
    "avg_price": 95.66000366210938,
-   "last": 94.86000061035156,
+   "last": 95.12999725341797,
    "opened": "2026-11-25"
   }
  },
@@ -709,6 +703,30 @@
     "SPY": 91932.79,
     "QQQ": 86435.03
    }
+  },
+  {
+   "date": "2026-12-14",
+   "value": 93336.89,
+   "invested": 33528.65,
+   "cash": 59808.24,
+   "n": 2,
+   "gross": 0.359,
+   "bench": {
+    "SPY": 90908.26,
+    "QQQ": 85251.65
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "value": 93249.63,
+   "invested": 16946.88,
+   "cash": 76302.75,
+   "n": 1,
+   "gross": 0.182,
+   "bench": {
+    "SPY": 90402.5,
+    "QQQ": 85158.55
+   }
   }
  ],
  "trades": [
@@ -907,6 +925,17 @@
    "price": 95.66,
    "fee": 17.06,
    "reason": "US REITs \u2014 target 18.2%"
+  },
+  {
+   "date": "2026-12-15",
+   "side": "SELL",
+   "ticker": "VTV",
+   "shares": 77.1732,
+   "price": 213.86,
+   "fee": 16.5,
+   "pnl": -523.14,
+   "held_days": 82,
+   "reason": "trend break"
   }
  ],
  "benchmarks": {
@@ -990,6 +1019,10 @@
   {
    "date": "2026-12-02",
    "msg": "backfilled 2 missed sessions (2026-12-01 to 2026-12-02)"
+  },
+  {
+   "date": "2026-12-15",
+   "msg": "backfilled 2 missed sessions (2026-12-14 to 2026-12-15)"
   }
  ]
 }
