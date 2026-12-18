@@ -13,73 +13,97 @@
   "long_only": true,
   "leverage": null
  },
- "cash": 25294.27479306292,
+ "cash": 3988.4364105852947,
  "positions": {
   "MPC": {
    "shares": 20.16241092478753,
    "avg_price": 402.8399963378906,
-   "last": 334.7049865722656,
+   "last": 340.4700012207031,
    "opened": "2026-11-11"
-  },
-  "MRNA": {
-   "shares": 13.692135760733875,
-   "avg_price": 220.83999633789062,
-   "last": 221.74000549316406,
-   "opened": "2026-11-25"
-  },
-  "BNO": {
-   "shares": 102.38953848800541,
-   "avg_price": 59.400001525878906,
-   "last": 54.52000045776367,
-   "opened": "2026-11-25"
   },
   "CRWD": {
    "shares": 20.312929027947213,
    "avg_price": 209.3000030517578,
-   "last": 230.94000244140625,
+   "last": 235.1300048828125,
    "opened": "2026-11-25"
   },
   "TGT": {
    "shares": 54.59287680855837,
    "avg_price": 172.37249755859375,
-   "last": 161.81500244140625,
-   "opened": "2026-12-02"
-  },
-  "CROX": {
-   "shares": 30.35003824980443,
-   "avg_price": 165.14999389648438,
-   "last": 146.41000366210938,
+   "last": 162.3699951171875,
    "opened": "2026-12-02"
   },
   "TXG": {
    "shares": 48.096678950807906,
    "avg_price": 63.43000030517578,
-   "last": 62.77000045776367,
+   "last": 71.66999816894531,
    "opened": "2026-12-09"
   },
   "ATI": {
    "shares": 25.53440520947057,
    "avg_price": 210.19000244140625,
-   "last": 207.84500122070312,
+   "last": 204.1699981689453,
    "opened": "2026-12-09"
   },
   "GMAB": {
    "shares": 77.41664606370345,
    "avg_price": 57.22999954223633,
-   "last": 53.400001525878906,
+   "last": 52.20000076293945,
    "opened": "2026-12-09"
   },
   "PANW": {
    "shares": 9.907891224218917,
    "avg_price": 455.8699951171875,
-   "last": 440.0450134277344,
+   "last": 455.2699890136719,
    "opened": "2026-12-09"
   },
-  "ILMN": {
-   "shares": 20.007495686307884,
-   "avg_price": 211.94000244140625,
-   "last": 210.6999969482422,
-   "opened": "2026-12-09"
+  "MRNA": {
+   "shares": 17.290319118403108,
+   "avg_price": 220.8300018310547,
+   "last": 220.8300018310547,
+   "opened": "2026-12-16"
+  },
+  "MU": {
+   "shares": 4.260831494347567,
+   "avg_price": 801.7899780273438,
+   "last": 801.7899780273438,
+   "opened": "2026-12-16"
+  },
+  "AMD": {
+   "shares": 7.618091275650181,
+   "avg_price": 454.45001220703125,
+   "last": 454.45001220703125,
+   "opened": "2026-12-16"
+  },
+  "BNO": {
+   "shares": 129.80574183816938,
+   "avg_price": 56.79999923706055,
+   "last": 56.79999923706055,
+   "opened": "2026-12-16"
+  },
+  "CROX": {
+   "shares": 39.05383039425365,
+   "avg_price": 143.47000122070312,
+   "last": 143.47000122070312,
+   "opened": "2026-12-16"
+  },
+  "TXN": {
+   "shares": 20.205055360089567,
+   "avg_price": 273.260009765625,
+   "last": 273.260009765625,
+   "opened": "2026-12-16"
+  },
+  "ENTG": {
+   "shares": 23.646435470405482,
+   "avg_price": 151.25,
+   "last": 151.25,
+   "opened": "2026-12-16"
+  },
+  "ETSY": {
+   "shares": 83.15322440934246,
+   "avg_price": 74.20999908447266,
+   "last": 74.20999908447266,
+   "opened": "2026-12-16"
   }
  },
  "equity": [
@@ -994,6 +1018,17 @@
    "bench": {
     "SPY": 90381.3,
     "QQQ": 87958.35
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "value": 80647.05,
+   "invested": 76658.61,
+   "cash": 3988.44,
+   "n": 15,
+   "bench": {
+    "SPY": 90720.14,
+    "QQQ": 89049.63
    }
   }
  ],
@@ -3076,6 +3111,122 @@
    "pnl": -418.2,
    "held_days": 5,
    "reason": "trend break"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "SELL",
+   "ticker": "ILMN",
+   "shares": 20.0075,
+   "price": 224.83,
+   "fee": 4.5,
+   "pnl": 253.4,
+   "held_days": 7,
+   "reason": "dropped from ranking"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "SELL",
+   "ticker": "MRNA",
+   "shares": 13.6921,
+   "price": 220.83,
+   "fee": 3.02,
+   "pnl": -3.16,
+   "held_days": 21,
+   "reason": "rebalance"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "BUY",
+   "ticker": "MRNA",
+   "shares": 17.2903,
+   "price": 220.83,
+   "fee": 3.82,
+   "reason": "rebalance"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "BUY",
+   "ticker": "MU",
+   "shares": 4.2608,
+   "price": 801.79,
+   "fee": 3.42,
+   "reason": "new position"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "BUY",
+   "ticker": "AMD",
+   "shares": 7.6181,
+   "price": 454.45,
+   "fee": 3.47,
+   "reason": "new position"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "SELL",
+   "ticker": "BNO",
+   "shares": 102.3895,
+   "price": 56.8,
+   "fee": 5.82,
+   "pnl": -272.03,
+   "held_days": 21,
+   "reason": "rebalance"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "BUY",
+   "ticker": "BNO",
+   "shares": 129.8057,
+   "price": 56.8,
+   "fee": 7.38,
+   "reason": "rebalance"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "SELL",
+   "ticker": "CROX",
+   "shares": 30.35,
+   "price": 143.47,
+   "fee": 4.35,
+   "pnl": -662.34,
+   "held_days": 14,
+   "reason": "rebalance"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "BUY",
+   "ticker": "CROX",
+   "shares": 39.0538,
+   "price": 143.47,
+   "fee": 5.61,
+   "reason": "rebalance"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "BUY",
+   "ticker": "TXN",
+   "shares": 20.2051,
+   "price": 273.26,
+   "fee": 5.53,
+   "reason": "new position"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "BUY",
+   "ticker": "ENTG",
+   "shares": 23.6464,
+   "price": 151.25,
+   "fee": 3.58,
+   "reason": "new position"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "BUY",
+   "ticker": "ETSY",
+   "shares": 83.1532,
+   "price": 74.21,
+   "fee": 6.18,
+   "reason": "new position"
   }
  ],
  "benchmarks": {
@@ -3088,7 +3239,7 @@
    "start_price": 717.510009765625
   }
  },
- "last_rebalance": "2026-12-09",
+ "last_rebalance": "2026-12-16",
  "log": [
   {
    "date": "2026-08-18",
@@ -3201,6 +3352,10 @@
   {
    "date": "2026-12-15",
    "msg": "backfilled 2 missed sessions (2026-12-14 to 2026-12-15)"
+  },
+  {
+   "date": "2026-12-16",
+   "msg": "rebalanced \u2014 140 qualified, 15 held"
   }
  ],
  "book": "weekly",
