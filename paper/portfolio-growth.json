@@ -22,12 +22,12 @@
   "leverage": 2.0,
   "backtest": "research/growth.py, 1996-10 to 2026-09 on index funds: 10.69% CAGR vs 10.20% for the S&P 500 TR, -27.2% vs -55.3% max drawdown"
  },
- "cash": 76354.53097097213,
+ "cash": 76363.1640595075,
  "positions": {
   "VNQ": {
    "shares": 178.1444530258779,
    "avg_price": 95.66000366210938,
-   "last": 95.44000244140625,
+   "last": 96.05999755859375,
    "opened": "2026-11-25"
   }
  },
@@ -774,6 +774,18 @@
    "bench": {
     "SPY": 95346.59,
     "QQQ": 91484.28
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "value": 93475.72,
+   "invested": 17112.56,
+   "cash": 76363.16,
+   "n": 1,
+   "gross": 0.183,
+   "bench": {
+    "SPY": 94984.23,
+    "QQQ": 90296.86
    }
   }
  ],
