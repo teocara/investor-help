@@ -21,127 +21,127 @@
   "leverage": null,
   "house_rules": "position count, equal weighting, sector cap and costs are house convention, not the table's \u2014 it supplies entries and exits only"
  },
- "cash": 872.2521554367777,
+ "cash": 493.404514173606,
  "positions": {
   "BRK-B": {
    "shares": 9.789422283974496,
    "avg_price": 504.260009765625,
-   "last": 585.4199829101562,
+   "last": 587.8400268554688,
    "opened": "2026-10-05"
   },
   "HDB": {
    "shares": 226.44860822997157,
    "avg_price": 22.280000686645508,
-   "last": 28.229999542236328,
+   "last": 28.15999984741211,
    "opened": "2026-10-09"
-  },
-  "NOW": {
-   "shares": 46.71619011438594,
-   "avg_price": 102.76000213623047,
-   "last": 78.08000183105469,
-   "opened": "2026-11-09"
   },
   "UBER": {
    "shares": 71.69374417493007,
    "avg_price": 63.86000061035156,
-   "last": 61.220001220703125,
+   "last": 61.66999816894531,
    "opened": "2026-12-07"
   },
   "KRE": {
    "shares": 70.16332732603944,
    "avg_price": 65.62999725341797,
-   "last": 61.0099983215332,
+   "last": 61.540000915527344,
    "opened": "2026-12-08"
   },
   "RH": {
    "shares": 51.59461041679142,
    "avg_price": 89.25,
-   "last": 56.529998779296875,
+   "last": 56.88999938964844,
    "opened": "2026-12-08"
   },
   "AI": {
    "shares": 553.8479808784621,
    "avg_price": 5.849999904632568,
-   "last": 4.849999904632568,
+   "last": 4.789999961853027,
    "opened": "2026-12-08"
   },
   "MC": {
    "shares": 93.3351924911824,
    "avg_price": 49.349998474121094,
-   "last": 44.70000076293945,
+   "last": 45.380001068115234,
    "opened": "2026-12-09"
   },
   "KBE": {
    "shares": 76.55130043528781,
    "avg_price": 60.16999816894531,
-   "last": 57.02000045776367,
+   "last": 57.540000915527344,
    "opened": "2026-12-09"
-  },
-  "BIRK": {
-   "shares": 173.4822038414295,
-   "avg_price": 25.229999542236328,
-   "last": 27.530000686645508,
-   "opened": "2026-12-11"
-  },
-  "WEAT": {
-   "shares": 214.4515412164686,
-   "avg_price": 20.40999984741211,
-   "last": 20.299999237060547,
-   "opened": "2026-12-11"
   },
   "DOW": {
    "shares": 170.9080757200861,
    "avg_price": 25.610000610351562,
-   "last": 25.729999542236328,
+   "last": 26.059999465942383,
    "opened": "2026-12-11"
   },
   "LIN": {
    "shares": 8.774529226869923,
    "avg_price": 487.9100036621094,
-   "last": 504.70001220703125,
+   "last": 508.25,
    "opened": "2026-12-16"
-  },
-  "NVO": {
-   "shares": 115.33325998767366,
-   "avg_price": 38.13999938964844,
-   "last": 39.279998779296875,
-   "opened": "2026-12-21"
   },
   "LLY": {
    "shares": 3.346451850233645,
    "avg_price": 1314.469970703125,
-   "last": 1329.22998046875,
+   "last": 1349.81005859375,
    "opened": "2026-12-21"
   },
   "AZN": {
    "shares": 25.026104831646197,
    "avg_price": 176.6699981689453,
-   "last": 176.6699981689453,
+   "last": 178.47000122070312,
    "opened": "2026-12-23"
   },
   "COST": {
    "shares": 4.224621498505736,
    "avg_price": 1046.5699462890625,
-   "last": 1046.5699462890625,
+   "last": 1051.81005859375,
    "opened": "2026-12-23"
   },
-  "UNH": {
-   "shares": 12.767063977223751,
-   "avg_price": 346.30999755859375,
-   "last": 346.30999755859375,
-   "opened": "2026-12-23"
+  "VRTX": {
+   "shares": 8.47324354371658,
+   "avg_price": 525.4099731445312,
+   "last": 525.4099731445312,
+   "opened": "2026-12-24"
   },
-  "AMAT": {
-   "shares": 14.63445639560464,
-   "avg_price": 302.1199951171875,
-   "last": 302.1199951171875,
-   "opened": "2026-12-23"
+  "HUBS": {
+   "shares": 27.65343506333527,
+   "avg_price": 160.99000549316406,
+   "last": 160.99000549316406,
+   "opened": "2026-12-24"
   },
-  "JPM": {
-   "shares": 14.30907807540651,
-   "avg_price": 308.989990234375,
-   "last": 308.989990234375,
-   "opened": "2026-12-23"
+  "CRM": {
+   "shares": 28.415948903953257,
+   "avg_price": 156.6699981689453,
+   "last": 156.6699981689453,
+   "opened": "2026-12-24"
+  },
+  "HD": {
+   "shares": 13.39328142147203,
+   "avg_price": 332.3999938964844,
+   "last": 332.3999938964844,
+   "opened": "2026-12-24"
+  },
+  "LOW": {
+   "shares": 20.291370950774386,
+   "avg_price": 219.39999389648438,
+   "last": 219.39999389648438,
+   "opened": "2026-12-24"
+  },
+  "GLOB": {
+   "shares": 108.84905859806157,
+   "avg_price": 40.900001525878906,
+   "last": 40.900001525878906,
+   "opened": "2026-12-24"
+  },
+  "ACN": {
+   "shares": 19.719732331125645,
+   "avg_price": 225.75999450683594,
+   "last": 225.75999450683594,
+   "opened": "2026-12-24"
   }
  },
  "equity": [
@@ -847,6 +847,17 @@
    "bench": {
     "SPY": 95732.42,
     "QQQ": 91385.78
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "value": 89096.47,
+   "invested": 88603.06,
+   "cash": 493.4,
+   "n": 20,
+   "bench": {
+    "SPY": 96487.13,
+    "QQQ": 91868.85
    }
   }
  ],
@@ -3950,6 +3961,146 @@
    "price": 308.99,
    "fee": 4.43,
    "reason": "Entry \u2014 RSI 38.4, score 7.0"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "SELL",
+   "ticker": "NOW",
+   "shares": 46.7162,
+   "price": 80.26,
+   "fee": 3.75,
+   "pnl": -1054.86,
+   "held_days": 45,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "SELL",
+   "ticker": "BIRK",
+   "shares": 173.4822,
+   "price": 28.33,
+   "fee": 4.91,
+   "pnl": 532.88,
+   "held_days": 13,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "SELL",
+   "ticker": "WEAT",
+   "shares": 214.4515,
+   "price": 20.19,
+   "fee": 4.33,
+   "pnl": -51.51,
+   "held_days": 13,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "SELL",
+   "ticker": "NVO",
+   "shares": 115.3333,
+   "price": 39.61,
+   "fee": 4.57,
+   "pnl": 164.97,
+   "held_days": 3,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "SELL",
+   "ticker": "UNH",
+   "shares": 12.7671,
+   "price": 350.35,
+   "fee": 4.47,
+   "pnl": 47.11,
+   "held_days": 1,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "SELL",
+   "ticker": "AMAT",
+   "shares": 14.6345,
+   "price": 297.52,
+   "fee": 4.35,
+   "pnl": -71.67,
+   "held_days": 1,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "SELL",
+   "ticker": "JPM",
+   "shares": 14.3091,
+   "price": 311.5,
+   "fee": 4.46,
+   "pnl": 31.46,
+   "held_days": 1,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "BUY",
+   "ticker": "VRTX",
+   "shares": 8.4732,
+   "price": 525.41,
+   "fee": 4.46,
+   "reason": "Entry \u2014 RSI 36.1, score 7.0"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "BUY",
+   "ticker": "HUBS",
+   "shares": 27.6534,
+   "price": 160.99,
+   "fee": 4.46,
+   "reason": "Entry \u2014 RSI 21.7, score 6.0"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "BUY",
+   "ticker": "CRM",
+   "shares": 28.4159,
+   "price": 156.67,
+   "fee": 4.46,
+   "reason": "Entry \u2014 RSI 21.8, score 6.0"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "BUY",
+   "ticker": "HD",
+   "shares": 13.3933,
+   "price": 332.4,
+   "fee": 4.46,
+   "reason": "Entry \u2014 RSI 24.3, score 6.0"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "BUY",
+   "ticker": "LOW",
+   "shares": 20.2914,
+   "price": 219.4,
+   "fee": 4.46,
+   "reason": "Entry \u2014 RSI 26.6, score 6.0"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "BUY",
+   "ticker": "GLOB",
+   "shares": 108.8491,
+   "price": 40.9,
+   "fee": 4.46,
+   "reason": "Entry \u2014 RSI 27.0, score 6.0"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "BUY",
+   "ticker": "ACN",
+   "shares": 19.7197,
+   "price": 225.76,
+   "fee": 4.46,
+   "reason": "Entry \u2014 RSI 27.7, score 6.0"
   }
  ],
  "benchmarks": {
@@ -4314,6 +4465,11 @@
    "date": "2026-12-23",
    "msg": "55 long signals, 20 held",
    "snapshot": "2026-12-25T01:42:21Z"
+  },
+  {
+   "date": "2026-12-24",
+   "msg": "50 long signals, 20 held",
+   "snapshot": "2026-12-26T01:38:27Z"
   }
  ]
 }
