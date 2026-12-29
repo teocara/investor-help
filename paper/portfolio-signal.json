@@ -21,127 +21,127 @@
   "leverage": null,
   "house_rules": "position count, equal weighting, sector cap and costs are house convention, not the table's \u2014 it supplies entries and exits only"
  },
- "cash": 493.404514173606,
+ "cash": 633.5229677308234,
  "positions": {
   "BRK-B": {
    "shares": 9.789422283974496,
    "avg_price": 504.260009765625,
-   "last": 587.8400268554688,
+   "last": 589.1900024414062,
    "opened": "2026-10-05"
   },
   "HDB": {
    "shares": 226.44860822997157,
    "avg_price": 22.280000686645508,
-   "last": 28.15999984741211,
+   "last": 28.079999923706055,
    "opened": "2026-10-09"
   },
   "UBER": {
    "shares": 71.69374417493007,
    "avg_price": 63.86000061035156,
-   "last": 61.66999816894531,
+   "last": 60.86000061035156,
    "opened": "2026-12-07"
   },
   "KRE": {
    "shares": 70.16332732603944,
    "avg_price": 65.62999725341797,
-   "last": 61.540000915527344,
+   "last": 61.47999954223633,
    "opened": "2026-12-08"
   },
   "RH": {
    "shares": 51.59461041679142,
    "avg_price": 89.25,
-   "last": 56.88999938964844,
+   "last": 55.060001373291016,
    "opened": "2026-12-08"
   },
   "AI": {
    "shares": 553.8479808784621,
    "avg_price": 5.849999904632568,
-   "last": 4.789999961853027,
+   "last": 4.75,
    "opened": "2026-12-08"
   },
   "MC": {
    "shares": 93.3351924911824,
    "avg_price": 49.349998474121094,
-   "last": 45.380001068115234,
+   "last": 45.15999984741211,
    "opened": "2026-12-09"
-  },
-  "KBE": {
-   "shares": 76.55130043528781,
-   "avg_price": 60.16999816894531,
-   "last": 57.540000915527344,
-   "opened": "2026-12-09"
-  },
-  "DOW": {
-   "shares": 170.9080757200861,
-   "avg_price": 25.610000610351562,
-   "last": 26.059999465942383,
-   "opened": "2026-12-11"
-  },
-  "LIN": {
-   "shares": 8.774529226869923,
-   "avg_price": 487.9100036621094,
-   "last": 508.25,
-   "opened": "2026-12-16"
   },
   "LLY": {
    "shares": 3.346451850233645,
    "avg_price": 1314.469970703125,
-   "last": 1349.81005859375,
+   "last": 1346.239990234375,
    "opened": "2026-12-21"
   },
   "AZN": {
    "shares": 25.026104831646197,
    "avg_price": 176.6699981689453,
-   "last": 178.47000122070312,
+   "last": 178.17999267578125,
    "opened": "2026-12-23"
   },
   "COST": {
    "shares": 4.224621498505736,
    "avg_price": 1046.5699462890625,
-   "last": 1051.81005859375,
+   "last": 1053.0799560546875,
    "opened": "2026-12-23"
   },
   "VRTX": {
    "shares": 8.47324354371658,
    "avg_price": 525.4099731445312,
-   "last": 525.4099731445312,
+   "last": 522.510009765625,
    "opened": "2026-12-24"
   },
   "HUBS": {
    "shares": 27.65343506333527,
    "avg_price": 160.99000549316406,
-   "last": 160.99000549316406,
+   "last": 159.8699951171875,
    "opened": "2026-12-24"
   },
   "CRM": {
    "shares": 28.415948903953257,
    "avg_price": 156.6699981689453,
-   "last": 156.6699981689453,
+   "last": 156.02999877929688,
    "opened": "2026-12-24"
   },
   "HD": {
    "shares": 13.39328142147203,
    "avg_price": 332.3999938964844,
-   "last": 332.3999938964844,
-   "opened": "2026-12-24"
-  },
-  "LOW": {
-   "shares": 20.291370950774386,
-   "avg_price": 219.39999389648438,
-   "last": 219.39999389648438,
+   "last": 331.54998779296875,
    "opened": "2026-12-24"
   },
   "GLOB": {
    "shares": 108.84905859806157,
    "avg_price": 40.900001525878906,
-   "last": 40.900001525878906,
+   "last": 40.2599983215332,
    "opened": "2026-12-24"
   },
-  "ACN": {
-   "shares": 19.719732331125645,
-   "avg_price": 225.75999450683594,
-   "last": 225.75999450683594,
-   "opened": "2026-12-24"
+  "BABA": {
+   "shares": 53.30683080397782,
+   "avg_price": 83.26000213623047,
+   "last": 83.26000213623047,
+   "opened": "2026-12-28"
+  },
+  "CROX": {
+   "shares": 31.23822346154261,
+   "avg_price": 142.0800018310547,
+   "last": 142.0800018310547,
+   "opened": "2026-12-28"
+  },
+  "PRNDY": {
+   "shares": 308.00325424097406,
+   "avg_price": 14.40999984741211,
+   "last": 14.40999984741211,
+   "opened": "2026-12-28"
+  },
+  "DEO": {
+   "shares": 45.206017853117615,
+   "avg_price": 98.18000030517578,
+   "last": 98.18000030517578,
+   "opened": "2026-12-28"
+  },
+  "BUD": {
+   "shares": 59.201370872983475,
+   "avg_price": 74.97000122070312,
+   "last": 74.97000122070312,
+   "opened": "2026-12-28"
   }
  },
  "equity": [
@@ -858,6 +858,17 @@
    "bench": {
     "SPY": 96487.13,
     "QQQ": 91868.85
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "value": 88833.18,
+   "invested": 88199.66,
+   "cash": 633.52,
+   "n": 20,
+   "bench": {
+    "SPY": 96272.06,
+    "QQQ": 91576.03
    }
   }
  ],
@@ -4101,6 +4112,106 @@
    "price": 225.76,
    "fee": 4.46,
    "reason": "Entry \u2014 RSI 27.7, score 6.0"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "KBE",
+   "shares": 76.5513,
+   "price": 57.51,
+   "fee": 4.4,
+   "pnl": -208.03,
+   "held_days": 19,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "DOW",
+   "shares": 170.9081,
+   "price": 26.64,
+   "fee": 4.55,
+   "pnl": 171.48,
+   "held_days": 17,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "LIN",
+   "shares": 8.7745,
+   "price": 510.27,
+   "fee": 4.48,
+   "pnl": 191.72,
+   "held_days": 12,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "LOW",
+   "shares": 20.2914,
+   "price": 219.73,
+   "fee": 4.46,
+   "pnl": 2.24,
+   "held_days": 4,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "SELL",
+   "ticker": "ACN",
+   "shares": 19.7197,
+   "price": 227.42,
+   "fee": 4.48,
+   "pnl": 28.25,
+   "held_days": 4,
+   "reason": "signal is now Neutral"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "BABA",
+   "shares": 53.3068,
+   "price": 83.26,
+   "fee": 4.44,
+   "reason": "Entry \u2014 RSI 38.8, score 7.0"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "CROX",
+   "shares": 31.2382,
+   "price": 142.08,
+   "fee": 4.44,
+   "reason": "Entry \u2014 RSI 14.8, score 5.0"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "PRNDY",
+   "shares": 308.0033,
+   "price": 14.41,
+   "fee": 4.44,
+   "reason": "Entry \u2014 RSI 15.7, score 5.0"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "DEO",
+   "shares": 45.206,
+   "price": 98.18,
+   "fee": 4.44,
+   "reason": "Entry \u2014 RSI 16.8, score 5.0"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "BUD",
+   "shares": 59.2014,
+   "price": 74.97,
+   "fee": 4.44,
+   "reason": "Entry \u2014 RSI 19.6, score 5.0"
   }
  ],
  "benchmarks": {
@@ -4470,6 +4581,11 @@
    "date": "2026-12-24",
    "msg": "50 long signals, 20 held",
    "snapshot": "2026-12-26T01:38:27Z"
+  },
+  {
+   "date": "2026-12-28",
+   "msg": "45 long signals, 20 held",
+   "snapshot": "2026-12-29T04:03:40Z"
   }
  ]
 }

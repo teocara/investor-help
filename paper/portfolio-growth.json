@@ -22,13 +22,25 @@
   "leverage": 2.0,
   "backtest": "research/growth.py, 1996-10 to 2026-09 on index funds: 10.69% CAGR vs 10.20% for the S&P 500 TR, -27.2% vs -55.3% max drawdown"
  },
- "cash": 76380.4331650106,
+ "cash": 17070.434794874058,
  "positions": {
   "VNQ": {
-   "shares": 178.1444530258779,
-   "avg_price": 95.66000366210938,
-   "last": 98.04000091552734,
+   "shares": 260.98611817412177,
+   "avg_price": 96.428154395082,
+   "last": 98.08000183105469,
    "opened": "2026-11-25"
+  },
+  "SPY": {
+   "shares": 34.634089669673656,
+   "avg_price": 738.5800170898438,
+   "last": 738.5800170898438,
+   "opened": "2026-12-28"
+  },
+  "VTV": {
+   "shares": 114.62648377999655,
+   "avg_price": 223.16000366210938,
+   "last": 223.16000366210938,
+   "opened": "2026-12-28"
   }
  },
  "equity": [
@@ -811,6 +823,18 @@
     "SPY": 96487.13,
     "QQQ": 91868.85
    }
+  },
+  {
+   "date": "2026-12-28",
+   "value": 93828.05,
+   "invested": 76757.61,
+   "cash": 17070.43,
+   "n": 3,
+   "gross": 0.818,
+   "bench": {
+    "SPY": 96272.06,
+    "QQQ": 91576.03
+   }
   }
  ],
  "trades": [
@@ -1020,6 +1044,33 @@
    "pnl": -523.14,
    "held_days": 82,
    "reason": "trend break"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "SPY",
+   "shares": 34.6341,
+   "price": 738.58,
+   "fee": 25.61,
+   "reason": "US large cap \u2014 target 27.3%"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "VTV",
+   "shares": 114.6265,
+   "price": 223.16,
+   "fee": 25.61,
+   "reason": "US large value \u2014 target 27.3%"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "BUY",
+   "ticker": "VNQ",
+   "shares": 82.8417,
+   "price": 98.08,
+   "fee": 8.13,
+   "reason": "US REITs \u2014 target 27.3%"
   }
  ],
  "benchmarks": {
@@ -1032,7 +1083,7 @@
    "start_price": 741.1
   }
  },
- "last_rebalance": "2026-11-25",
+ "last_rebalance": "2026-12-28",
  "log": [
   {
    "date": "2026-09-24",
@@ -1111,6 +1162,20 @@
   {
    "date": "2026-12-21",
    "msg": "backfilled 2 missed sessions (2026-12-18 to 2026-12-21)"
+  },
+  {
+   "date": "2026-12-28",
+   "msg": "rebalanced \u2014 3 of 11 sleeves pass, gross 1.09x, T-bill 4.21%",
+   "rejected": {
+    "IWM": "below its 210-day average",
+    "VGK": "below its 210-day average",
+    "EFA": "below its 210-day average",
+    "VWO": "below its 210-day average",
+    "GLD": "below its 210-day average",
+    "TLT": "below its 210-day average",
+    "IEF": "below its 210-day average",
+    "LQD": "below its 210-day average"
+   }
   }
  ]
 }
