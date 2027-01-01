@@ -22,24 +22,18 @@
   "leverage": 2.0,
   "backtest": "research/growth.py, 1996-10 to 2026-09 on index funds: 10.69% CAGR vs 10.20% for the S&P 500 TR, -27.2% vs -55.3% max drawdown"
  },
- "cash": 17072.36487777873,
+ "cash": 42323.18822328459,
  "positions": {
   "VNQ": {
    "shares": 260.98611817412177,
    "avg_price": 96.428154395082,
-   "last": 97.44000244140625,
+   "last": 94.80999755859375,
    "opened": "2026-11-25"
-  },
-  "SPY": {
-   "shares": 34.634089669673656,
-   "avg_price": 738.5800170898438,
-   "last": 736.27001953125,
-   "opened": "2026-12-28"
   },
   "VTV": {
    "shares": 114.62648377999655,
    "avg_price": 223.16000366210938,
-   "last": 223.0800018310547,
+   "last": 219.47000122070312,
    "opened": "2026-12-28"
   }
  },
@@ -847,6 +841,30 @@
     "SPY": 95970.96,
     "QQQ": 91043.04
    }
+  },
+  {
+   "date": "2026-12-30",
+   "value": 92752.25,
+   "invested": 50433.85,
+   "cash": 42318.4,
+   "n": 2,
+   "gross": 0.544,
+   "bench": {
+    "SPY": 95102.84,
+    "QQQ": 90356.23
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "value": 92224.36,
+   "invested": 49901.17,
+   "cash": 42323.19,
+   "n": 2,
+   "gross": 0.541,
+   "bench": {
+    "SPY": 94294.69,
+    "QQQ": 89396.85
+   }
   }
  ],
  "trades": [
@@ -1083,6 +1101,17 @@
    "price": 98.08,
    "fee": 8.13,
    "reason": "US REITs \u2014 target 27.3%"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "SELL",
+   "ticker": "SPY",
+   "shares": 34.6341,
+   "price": 729.61,
+   "fee": 25.27,
+   "pnl": -335.94,
+   "held_days": 2,
+   "reason": "trend break"
   }
  ],
  "benchmarks": {
@@ -1188,6 +1217,10 @@
     "IEF": "below its 210-day average",
     "LQD": "below its 210-day average"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "msg": "backfilled 2 missed sessions (2026-12-30 to 2026-12-31)"
   }
  ]
 }
